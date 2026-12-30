@@ -1,16 +1,67 @@
-# React + Vite
+# Acuity Scheduling Landing Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Landing page responsiva para o Acuity Scheduling, desenvolvida com React e Vite.
 
-Currently, two official plugins are available:
+## Sobre o projeto
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+O projeto apresenta uma página institucional com navegação, apresentação dos recursos, chamada para ação, integrações, suporte e rodapé.
 
-## React Compiler
+## Tecnologias
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- JavaScript
+- CSS
 
-## Expanding the ESLint configuration
+## Estrutura
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```text
+src/
+├── assets/          # Imagens e recursos visuais
+├── components/      # Componentes da landing page
+├── data/            # Dados de conteúdo
+├── App.jsx          # Composição principal
+├── index.css        # Estilos da aplicação
+└── main.jsx         # Ponto de entrada
+```
+
+## Pré-requisitos
+
+- Node.js
+- npm
+
+## Como executar
+
+Clone o repositório:
+
+```bash
+git clone https://github.com/RennanRangel/AcuitySheduiling-Landing-Page.git
+```
+
+Entre na pasta do projeto:
+
+```bash
+cd AcuitySheduiling-Landing-Page
+```
+
+Instale as dependências:
+
+```bash
+npm install
+```
+
+Inicie o servidor de desenvolvimento:
+
+```bash
+npm run dev
+```
+
+Abra no navegador o endereço exibido no terminal, geralmente `http://localhost:5173`.
+
+## Comandos úteis
+
+```bash
+npm run build   # Gera a versão de produção
+npm run preview # Visualiza a versão de produção
+npm run lint    # Executa o ESLint
+```
